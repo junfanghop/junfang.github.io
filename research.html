@@ -42,8 +42,10 @@ figure { margin: 24px 0 12px; }
 figure img { display: block; width: 100%; height: auto; }
 figcaption { margin-top: 8px; }
 .dissertation-title { margin-bottom: 0; }
-.social-shopping-example { max-width: 680px; margin: 14px 0 20px; }
-.social-shopping-example > a { display: block; }
+.social-shopping-example { max-width: 450px; margin: 14px 0 20px; }
+.social-shopping-pair { display: grid; grid-template-columns: minmax(0, .96fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.social-shopping-pair a { position: relative; display: block; }
+.social-shopping-product-link { position: absolute; top: 80.4%; left: 3%; width: 70%; height: 4.2%; outline: 2px solid #8fc9fa; pointer-events: none; }
 .course { margin-top: 29px; }
 .course h4 { font-size: 16px; line-height: 1.55; margin: 0 0 3px; }
 .course-ratings { margin: 0; }
@@ -85,10 +87,16 @@ footer p { margin: 0; }
 <strong>The Politics of Digital Platforms: Three Essays on Polarization, Nationalism, and Censorship</strong>
 </p>
 <figure class="social-shopping-example">
-<a href="social-shopping-tallow-redacted.jpg" aria-label="View the full-size TikTok Shop example">
-<img src="social-shopping-tallow-redacted.jpg" width="1120" height="642" alt="Two TikTok videos by the same creator link to the same tallow moisturizer. The left video shows a political clip, the center video does not, and the right panel shows the product listing. The creator's face and account name are blacked out.">
+<div class="social-shopping-pair">
+<a href="tallow-tiktok-video-redacted.jpg" aria-label="View the full-size redacted TikTok video screenshot">
+<img src="tallow-tiktok-video-redacted.jpg" width="442" height="771" alt="A TikTok video shows a political clip and an in-video shopping link for beef tallow moisturizer. The creator's face and account name are covered.">
+<span class="social-shopping-product-link" aria-hidden="true"></span>
 </a>
-<figcaption class="note">Social shopping on TikTok Shop: the same creator promotes a tallow moisturizer in two videos, one with partisan cues (left) and one without (center). Both link to the same product (right).</figcaption>
+<a href="tallow-tiktok-product.jpg" aria-label="View the full-size TikTok Shop product screenshot">
+<img src="tallow-tiktok-product.jpg" width="475" height="794" alt="TikTok Shop product page showing a jar of tallow moisturizer.">
+</a>
+</div>
+<figcaption class="note">The outlined link in the video (left) opens the TikTok Shop listing for the tallow moisturizer (right).</figcaption>
 </figure>
 <p>
 The first two essays ask when political content draws more attention and helps creators sell products through social shopping, where viewers can buy directly from a video. The third examines how governments in more than 80 countries ask digital platforms to remove online content.
